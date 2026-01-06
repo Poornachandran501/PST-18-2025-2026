@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="a greater than b"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-01-06 10.16.21 AM"/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVZNRjlITlQ7MjAyNi0wMS0wNjsxMC4wNi4zNSBBTTsyNzU5"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVZNRjlITlQ7MjAyNi0wMS0wNjsxMC4xNi4yMSBBTTsxOzI4NjM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="b"/>
+            <if expression="a&gt;b">
+                <then>
+                    <output expression="a" newline="True"/>
+                </then>
+                <else/>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
